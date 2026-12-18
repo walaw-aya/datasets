@@ -4,6 +4,7 @@
 
 ### Data for *WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors*
 
+[![Paper](https://img.shields.io/badge/Paper-arXiv-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.29162)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
 [![🤗 Base dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-walaw--aya--base--dataset-FFD21E)](https://huggingface.co/datasets/eyadnnasr/walaw-aya-base-dataset)
 [![🤗 Tajweed dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-walaw--aya--tajweed--dataset-FFD21E)](https://huggingface.co/datasets/eyadnnasr/walaw-aya-tajweed-dataset)
@@ -436,6 +437,7 @@ See each Hugging Face dataset card for the full schema and a Whisper fine-tuning
 
 ## Relation to the paper
 
+📄 **Paper:** [WalawAya on arXiv](https://arxiv.org/abs/2612.29162)
 | Paper element | Where it lives |
 |---|---|
 | Base dataset (Table III) | [Hugging Face base dataset](https://huggingface.co/datasets/eyadnnasr/walaw-aya-base-dataset) |
@@ -468,11 +470,13 @@ If you use these resources, please cite the paper:
 
 ```bibtex
 @article{nasr2026walawaya,
-  title   = {WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors},
-  author  = {Nasr, Eyad and Dar, Muhammad Zaid and Sajjad, Furqan and Aburas, Reham Mohamed},
-  journal = {IEEE Transactions on Audio, Speech and Language Processing},
-  year    = {2026},
-  note    = {Manuscript}
+      title={WalawAya: A Resource-Constrained End-to-End ASR Framework for On-Device Detection of Quranic Recitation and Tajweed Errors}, 
+      author={Eyad Nasr and Muhammad Zaid Dar and Furqan Sajjad and Reham Mohamed Aburas},
+      year={2026},
+      eprint={2612.29162},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.29162}, 
 }
 ```
 
